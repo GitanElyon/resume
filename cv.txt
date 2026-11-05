@@ -1,0 +1,176 @@
+==============================================================================
+CURRICULUM VITAE
+==============================================================================
+
+GITAN ELYON MANDELL-BALOGH
+Software Engineer
+------------------------------------------------------------------------------
+Baltimore, MD  |  443-224-8540  |  gitanelyon@gmail.com
+Website: https://gitanelyon.dev
+GitHub:  https://github.com/gitanelyon
+LinkedIn: https://www.linkedin.com/in/gitanelyon/
+Citizenship: U.S. Citizen (eligible for security clearance)
+==============================================================================
+
+SUMMARY
+-------
+Systems Engineer specializing in high-performance backend and security
+infrastructure using Rust and Go. Experienced in low-latency systems, LLM-
+driven search, and Nix-based reproducible build environments, delivering
+scalable solutions across startup and enterprise settings. Research
+experience in computational geometry, with a first-author arXiv publication.
+
+EDUCATION
+---------
+University of Maryland, College Park
+  Bachelor of Science in Information Science
+  Minor in Cyber Security (declaration in progress)
+  Expected graduation: May 2028
+  Extracurriculars: Cyber Security Club, Linux Club, App Dev Club
+  Research Assistant (2025-2026): cluster algorithms and neighborhood
+  graphs, under faculty supervision
+
+Johns Hopkins University - Engineering Summer Program (Summer 2023)
+  GPA: 3.66
+  Hands-on engineering problem solving with faculty and peers
+
+Jemicy High School, Baltimore, MD (graduated 2024)
+  GPA: 3.5
+  Coursework: Computer Science 1 & 2, Discrete Math, Advanced Chemistry,
+  3D Modeling
+  Extracurriculars: Robotics Club, Computer Science Club, Debate Club,
+  Rock Climbing Team
+
+PUBLICATIONS
+------------
+[First author] "Proximity Alert: Ipelets for Neighborhood Graphs and
+Clustering", arXiv:2603.27023 (cs.CG), March 2026.
+  Co-authors: J. Cagan, B. Fatima, A. H. Gezalyan, D. Sivakumar,
+  A. Srinivasan, Y. Sun, V. Zaprosyan, D. M. Mount.
+  Visualization tooling (Ipelets, written in Lua) for neighborhood graphs
+  and clustering algorithms, including epsilon-neighbor, Gabriel, k-NN,
+  relative-neighbor, and Yao graphs, plus DBSCAN, k-means, and mean shift.
+  https://arxiv.org/abs/2603.27023
+
+WORK EXPERIENCE
+---------------
+Ridgeback - Systems Security Engineer (April 2026 - Present)
+  - Build Rust-based network security tooling on a Tauri and cloud
+    architecture to detect and prevent infrastructure threats.
+  - Author logic-based access-control constraints in Scryer Prolog,
+    enabling verifiable authorization checks that eliminate classes of
+    logic vulnerabilities.
+  - Optimize Rust systems code for performance and memory safety in
+    production security workloads.
+
+NexSys - Full Stack Developer (May 2025 - October 2025)
+  - Built high-performance desktop interfaces with Rust and Dioxus,
+    delivering memory-safe, low-latency UIs for data-heavy workflows.
+  - Led sprint demos and coordinated asynchronous Git/GitHub workflows
+    for a remote-first engineering team.
+  - Automated local builds and developer workflows with custom Lua
+    scripts, cutting manual setup time and removing repetitive steps.
+
+Mind Over Machines - Infrastructure Engineer (May 2024 - September 2024)
+  - Profiled and resolved performance bottlenecks in enterprise
+    applications, improving end-user response times.
+  - Implemented automated CI/CD pipelines and system monitoring to speed
+    reliable deployments.
+  - Collaborated across levels in Agile teams to deliver infrastructure
+    upgrades for the company.
+
+Gulp Data - Back End Intern (May 2023 - September 2023)
+  - Developed and maintained Python backends for data-intensive client
+    applications, sustaining 99.9% uptime.
+  - Integrated LLM-driven search into QA retrieval using Solr and
+    PostgreSQL, improving answer accuracy and query speed.
+  - Adopted senior-engineer-led best practices for code quality, security,
+    and architectural design.
+
+Freelance - Software Engineer (January 2023 - Present)
+  - Architected and deployed 10+ lightweight client applications in Go
+    and Rust end to end, from requirements through deployment.
+  - Built cross-platform tools with minimal resource footprint as a solo
+    engineer, owning the full development lifecycle for each client.
+  - Standardized builds with Nix, guaranteeing identical environments
+    across development, testing, and production.
+
+PROJECTS
+--------
+Major:
+  Qst - Quick Script Tool (September 2025)
+    Rust, Linux, CLI tooling
+    Extensible CLI for Linux system management with a plugin API.
+    Published on crates.io, nixpkgs, and the AUR; hundreds of downloads
+    and an active user community.
+    https://github.com/GitanElyon/qst
+
+  Suilend Liquidator (October 2025)
+    Rust, TypeScript, concurrency (private repository)
+    Rebuilt a latency-critical service from TypeScript to Rust, cutting
+    execution latency and raising throughput under sustained load;
+    concurrent systems for real-time interaction with on-chain smart
+    contracts.
+
+  Minos - Tetris AI (May 2025)
+    Python, Rust, machine learning
+    AI agent that plays Tetris: Python for game state management, Rust
+    for performance-critical decision making; competitive against human
+    opponents.
+    https://github.com/GitanElyon/minos
+
+  Papyr - CodeMirror Plugin (2024)
+    TypeScript, CodeMirror 6
+    Markdown parsing extension bringing Obsidian-style editing to
+    CodeMirror-based editors.
+    https://gitanelyon.dev/papyr
+
+Minor:
+  Personal Website (2024)
+    Dioxus, Rust, CSS
+    Portfolio and resume site in a clean, responsive design.
+    https://gitanelyon.dev
+
+  Hyprwall - Linux Wallpaper Manager (2024)
+    Bash, Linux
+    CLI tool to manage, set, and organize desktop wallpapers.
+    https://github.com/GitanElyon/hyprwall
+
+  STW Utilitools (2023)
+    Rust, HTML/CSS, Tauri
+    Desktop utility application for a game, built with Rust and Tauri.
+    https://github.com/GitanElyon/STW-Utilitools
+
+  ArcIll - E-commerce Website (2024)
+    Vue, Node.js, Cloudflare R2
+    Full-stack storefront with product browsing, cart, and checkout.
+    https://arcill.art
+
+  NixOS Configuration (2026)
+    Nix, Bash, Linux
+    Personal NixOS configuration for a reproducible development
+    environment across machines. (private)
+
+SKILLS
+------
+Languages:     Rust, Go, Python, JavaScript/TypeScript, Java, C/C++, C#,
+               Lua, HTML/CSS
+Frameworks:    Tauri, Dioxus, React, Node.js, Django, Vue, Svelte,
+               Electron
+Data:          PostgreSQL, Supabase, Solr, Redis, MongoDB, SurrealDB
+Tools:         Git, Docker, Nix, Linux, AWS, Cloudflare, CI/CD, Azure
+Other:         LLM integration, CLI tooling, Agile methodologies, Figma,
+               Adobe Suite
+
+MILESTONES
+----------
+- First-author arXiv publication in computational geometry (March 2026)
+- Five engineering roles across four companies plus freelance work by end
+  of second year of college
+- Open-source tooling published to crates.io, nixpkgs, and the AUR
+- Sustained 99.9% uptime on production backends
+- Implemented Nix-based reproducible build environments across projects
+
+CERTIFICATIONS
+--------------
+None yet. Working toward CompTIA Security+ (targeting Fall 2026).
