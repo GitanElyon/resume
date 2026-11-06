@@ -27,6 +27,15 @@ You can either view it in your browser or save it to your computer as a PDF.
 
 Because it is an HTML page, I will be able to customize the CSS rules change how the PDF renders the HTML.
 
+# Screen vs Print styling
+
+`index.html` uses one HTML file with two stylesheets:
+
+- `style.css` (`media="screen"`) - the styled two-column version you see in the browser.
+- `print.css` (`media="print"`) - a minimal black-on-white single-column version for printing and PDF download. It linearizes the same HTML (header, contact, summary, experience, projects, skills, education, publications), so it stays ATS-friendly and fits US Letter.
+
+The download button calls `window.print()`, so Save as PDF automatically uses `print.css`. No separate HTML to maintain.
+
 # Building
 
 `index.html` is generated from `resume.toml`:

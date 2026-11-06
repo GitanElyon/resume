@@ -281,10 +281,9 @@ render() {
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>GitanElyon Resume</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="print.js"></script>
+    <link rel="stylesheet" href="style.css" media="screen">
+    <link rel="stylesheet" href="print.css" media="print">
     <script src="scale.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <script src="ui.js"></script>
   </head>
 
@@ -299,7 +298,7 @@ render() {
             <p class="title">$p_title</p>
           </div>
 
-          <section class="sidebar-section">
+          <section class="sidebar-section education-section">
             <h2>Education</h2>
             <div class="education-item">
               <p class="edu-institution">$e_school</p>
@@ -308,7 +307,7 @@ render() {
             </div>
           </section>
 
-          <section class="sidebar-section">
+          <section class="sidebar-section publications-section">
             <h2>Publications</h2>
 HEAD
 
@@ -327,7 +326,7 @@ PUB
 
           </section>
 
-          <section class="sidebar-section">
+          <section class="sidebar-section skills-section">
             <h2>Skills</h2>
 SKILLS_MID
 
@@ -375,12 +374,12 @@ SKILLS_MID
 
         <!-- Main Content -->
         <main class="main-content">
-          <section class="content-section">
+          <section class="content-section summary-section">
             <h2>Summary</h2>
             <p>$summary</p>
           </section>
 
-          <section class="content-section">
+          <section class="content-section experience-section">
             <h2>Professional Experience</h2>
 CONTACT_TOP
 
@@ -404,7 +403,7 @@ JOB_END
 
           </section>
 
-          <section class="content-section">
+          <section class="content-section projects-section">
             <h2>Technical Projects</h2>
 PROJ_HEAD
 

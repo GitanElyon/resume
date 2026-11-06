@@ -39,7 +39,7 @@ jobs = [
     { company = "NexSys", title = "Full Stack Developer", start_date = "2025-05", end_date = "2025-10", bullets = [
         "Built high-performance desktop interfaces with Rust and Dioxus, delivering memory-safe, low-latency UIs for data-heavy workflows.",
         "Led sprint demos and coordinated asynchronous Git/GitHub workflows for a remote-first engineering team.",
-        "Automated local builds and developer workflows with custom Lua scripts, cutting manual setup time and removing repetitive steps."
+        "Automated local builds and developer workflows with custom Lua scripts, cutting manual setup time from minutes to seconds."
     ] },
     { company = "Freelancing", title = "Software Engineer", start_date = "2023-01", end_date = "Present", bullets = [
         "Architected and deployed 10+ lightweight client applications in Go and Rust end to end, from requirements through deployment.",

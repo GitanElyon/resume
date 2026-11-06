@@ -5,10 +5,9 @@
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>GitanElyon Resume</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="print.js"></script>
+    <link rel="stylesheet" href="style.css" media="screen">
+    <link rel="stylesheet" href="print.css" media="print">
     <script src="scale.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <script src="ui.js"></script>
   </head>
 
@@ -23,7 +22,7 @@
             <p class="title">Software Engineer</p>
           </div>
 
-          <section class="sidebar-section">
+          <section class="sidebar-section education-section">
             <h2>Education</h2>
             <div class="education-item">
               <p class="edu-institution">University of Maryland</p>
@@ -32,7 +31,7 @@
             </div>
           </section>
 
-          <section class="sidebar-section">
+          <section class="sidebar-section publications-section">
             <h2>Publications</h2>
             <div class="publication-item">
               <p class="pub-title">Proximity Alert: Ipelets for Neighborhood Graphs and Clustering</p>
@@ -43,7 +42,7 @@
 
           </section>
 
-          <section class="sidebar-section">
+          <section class="sidebar-section skills-section">
             <h2>Skills</h2>
             <div class="skill-category">
               <h3>Languages</h3>
@@ -130,12 +129,12 @@
 
         <!-- Main Content -->
         <main class="main-content">
-          <section class="content-section">
+          <section class="content-section summary-section">
             <h2>Summary</h2>
             <p>Systems Engineer specializing in high-performance backend and security infrastructure using Rust and Go. Experienced in low-latency systems, LLM-driven search, and Nix-based reproducible build environments, delivering scalable solutions across startup and enterprise settings.</p>
           </section>
 
-          <section class="content-section">
+          <section class="content-section experience-section">
             <h2>Professional Experience</h2>
             <div class="job">
               <h3>Systems Security Engineer</h3>
@@ -152,7 +151,7 @@
               <ul>
                 <li>Built high-performance desktop interfaces with Rust and Dioxus, delivering memory-safe, low-latency UIs for data-heavy workflows.</li>
                 <li>Led sprint demos and coordinated asynchronous Git/GitHub workflows for a remote-first engineering team.</li>
-                <li>Automated local builds and developer workflows with custom Lua scripts, cutting manual setup time and removing repetitive steps.</li>
+                <li>Automated local builds and developer workflows with custom Lua scripts, cutting manual setup time from minutes to seconds.</li>
               </ul>
             </div>
             <div class="job">
@@ -185,7 +184,7 @@
 
           </section>
 
-          <section class="content-section">
+          <section class="content-section projects-section">
             <h2>Technical Projects</h2>
             <div class="job">
               <h3>Qst - Quick Script Tool</h3>

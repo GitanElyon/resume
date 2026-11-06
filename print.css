@@ -1,0 +1,226 @@
+/* print.css - boring, professional print/PDF version.
+   Loaded with media="print" alongside style.css (media="screen").
+   Same HTML, single-column black-on-white for ATS, recruiters, and PDF. */
+
+@page {
+  size: Letter;
+  margin: 0.5in 0.6in;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  background: #fff !important;
+  color: #000;
+  margin: 0;
+  padding: 0;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.4;
+}
+
+.resume-wrapper, .container {
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+/* Linearize: sidebar + main become one column, reordered via flex. */
+.container {
+  display: flex !important;
+  flex-direction: column;
+}
+
+.sidebar, .main-content {
+  display: contents;
+}
+
+/* Order: header, contact, summary, experience, projects, skills, education, pubs */
+.sidebar-header { order: 1; }
+.contact-section { order: 2; }
+.summary-section { order: 3; }
+.experience-section { order: 4; }
+.projects-section { order: 5; }
+.skills-section { order: 6; }
+.education-section { order: 7; }
+.publications-section { order: 8; }
+
+/* Header */
+.sidebar-header {
+  text-align: center;
+  margin-bottom: 6pt;
+}
+
+.sidebar-header h1, .sidebar-header h2 {
+  display: inline;
+  font-size: 20pt;
+  font-weight: 700;
+  color: #000;
+  line-height: 1.2;
+}
+
+.sidebar-header h1::after {
+  content: " ";
+}
+
+.sidebar-header .title {
+  font-size: 11pt;
+  font-weight: 400;
+  color: #000;
+  margin: 2pt 0 0 0;
+}
+
+/* Contact: single centered line, hide labels and heading */
+.contact-section h2, .contact-label {
+  display: none;
+}
+
+.contact-section {
+  text-align: center;
+  margin-bottom: 8pt;
+}
+
+.contact-section .contact-item {
+  display: inline;
+  font-size: 9pt;
+  color: #000;
+}
+
+.contact-section .contact-item p,
+.contact-section .contact-item a {
+  display: inline;
+  font-size: 9pt;
+  color: #000;
+  text-decoration: none;
+}
+
+.contact-section .contact-item + .contact-item::before {
+  content: " | ";
+  color: #000;
+}
+
+/* Sections */
+.content-section, .sidebar-section {
+  margin-bottom: 8pt;
+}
+
+.content-section h2, .sidebar-section h2 {
+  font-size: 12pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #000;
+  border-bottom: 1px solid #000;
+  padding-bottom: 2pt;
+  margin-bottom: 4pt;
+}
+
+.content-section > p {
+  margin: 0 0 4pt 0;
+  text-align: left;
+}
+
+/* Jobs / projects */
+.job {
+  margin-bottom: 6pt;
+  break-inside: avoid;
+}
+
+.job h3 {
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: #000;
+  margin: 0;
+}
+
+.job-meta {
+  font-size: 9.5pt;
+  font-style: italic;
+  color: #000;
+  margin: 0 0 2pt 0;
+}
+
+.job ul {
+  margin: 2pt 0 0 16pt;
+  padding: 0;
+  list-style: disc;
+}
+
+.job li {
+  font-size: 10pt;
+  color: #000;
+  margin: 1pt 0;
+  padding: 0;
+  line-height: 1.4;
+}
+
+.job li::before {
+  content: none;
+}
+
+.job a, .pub-link {
+  color: #000;
+  text-decoration: underline;
+}
+
+/* Skills: inline, comma-separated */
+.skill-category {
+  margin-bottom: 2pt;
+}
+
+.skill-category h3 {
+  display: inline;
+  font-size: 10pt;
+  font-weight: 700;
+  color: #000;
+}
+
+.skill-category h3::after {
+  content: ": ";
+}
+
+.skill-list {
+  display: inline;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.skill-list li {
+  display: inline;
+  font-size: 10pt;
+  color: #000;
+}
+
+.skill-list li + li::before {
+  content: ", ";
+}
+
+/* Education / publications */
+.edu-institution, .pub-title {
+  font-weight: 700;
+  color: #000;
+  font-size: 10pt;
+  margin: 0;
+}
+
+.edu-detail, .pub-detail {
+  font-size: 10pt;
+  color: #000;
+  margin: 0;
+}
+
+.pub-link {
+  font-size: 9pt;
+}
+
+/* Never print UI chrome */
+.download-btn, .website-btn {
+  display: none !important;
+}
