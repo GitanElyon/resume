@@ -23,7 +23,7 @@ citizenship = "U.S. Citizen - Eligible for Security Clearance"
 school = "University of Maryland"
 degree = "Bachelor of Science"
 major = "Information Science"
-minor = "Cyber Security" # not yet declared; omitted from rendered output until it is
+minor = "Cyber Security" 
 graduation = "Expected May 2028"
 
 [summary]

@@ -167,6 +167,7 @@ load() {
           school) e_school="$b" ;;
           degree) e_degree="$b" ;;
           major) e_major="$b" ;;
+          minor) e_minor="$b" ;;
           graduation) e_grad="$b" ;;
           summary) summary="$b" ;;
         esac
@@ -269,8 +270,9 @@ degree_short() {
 # ---------------------------------------------------------------------------
 render() {
   local tmp="$1" i k b
-  local e_degree_short
+  local e_degree_short e_minor_line=""
   e_degree_short="$(degree_short "$e_degree")"
+  [[ -n "${e_minor:-}" ]] && e_minor_line="              <p class=\"edu-detail\">Minor: $e_minor</p>"$'\n'
 
   {
     cat <<HEAD
@@ -303,7 +305,7 @@ render() {
             <div class="education-item">
               <p class="edu-institution">$e_school</p>
               <p class="edu-detail">$e_degree_short $e_major</p>
-              <p class="edu-detail">$e_grad</p>
+${e_minor_line}              <p class="edu-detail">$e_grad</p>
             </div>
           </section>
 
