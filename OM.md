@@ -61,6 +61,11 @@ Major projects are those that had a significant impact, either in terms of scale
   - Summary: Built a custom markdown parser plugin for Codemirror allowing for Obsidian-style editing.
   - Link: https://gitanelyon.dev/papyr
 
+- Monke - TUI Typing Test
+  - Role/tech: Rust, TUI
+  - Summary: Built and published a terminal based TUI typing test based on MonkeType.
+  - Link: https://github.com/GitanElyon/monke
+
 ## Minor Projects
 Minor projects are those that may not have had as large of an impact or scope but still demonstrate my skills and interests. These projects may be smaller in scale or more experimental in nature.
 
